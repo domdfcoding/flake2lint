@@ -28,6 +28,8 @@ def example_file(tmp_pathplus: PathPlus) -> PathPlus:
 			"\teaster = calc_easter(today.year)",
 			"\teaster_margin = timedelta(days=7)",
 			'',
+			"is_none = annotation is None or annotation is type(None):  # noqa: E721",
+			'',
 			])
 
 	return example_file

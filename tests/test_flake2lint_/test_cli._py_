@@ -8,3 +8,5 @@ def foo(  # noqa
 def easter_egg() -> None:  # noqa: D102,D103  # pragma: no cover
 	easter = calc_easter(today.year)
 	easter_margin = timedelta(days=7)
+
+is_none = annotation is None or annotation is type(None):  # noqa: E721  # pylint: disable=unidiomatic-typecheck

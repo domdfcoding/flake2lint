@@ -54,6 +54,7 @@ code_mapping = {
 		"A001": "redefined-builtin",
 		"A002": "redefined-builtin",
 		"A003": "redefined-builtin",
+		"E721": "unidiomatic-typecheck",
 		}
 
 PYLINT_INLINE_REGEXP = re.compile(
